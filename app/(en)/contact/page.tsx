@@ -16,7 +16,7 @@ const path = "/contact"
 export const metadata: Metadata = pageMetadata({
   title: "Contact Us | Equipment Rental Quote",
   description:
-    "Get an equipment rental quote from Abdul Masood Trading LLC, Sohar. Call +968 7928 8727, WhatsApp, or email info@masoodlifts.com.",
+    "Get an equipment rental quote from Abdul Masood Trading LLC, Sohar. Call or WhatsApp +968 7928 8727 with the machine, site, and dates.",
   path,
 })
 

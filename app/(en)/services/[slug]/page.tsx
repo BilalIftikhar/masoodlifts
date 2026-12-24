@@ -8,6 +8,7 @@ import { indexedServiceAreaPages, serviceAreaPages, getServiceAreaPage } from "@
 import { services, getServiceBySlug } from "@/lib/services"
 import { getEquipment } from "@/lib/equipment"
 import { siteConfig } from "@/lib/site-config"
+import { arabicPathFor } from "@/lib/arabic"
 
 type PageProps = { params: Promise<{ slug: string }> }
 
@@ -54,11 +55,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { slug } = await params
   const page = resolve(slug)
   if (!page) return {}
+  const arPath = arabicPathFor(page.href)
 
   return pageMetadata({
     title: page.metaTitle,
     description: page.metaDescription,
     path: page.href,
+    ...(arPath && { languages: { en: page.href, ar: arPath } }),
     // The 42 generated equipment × city pages share ~93% of their text, and
     // that many near-duplicates can read as doorway pages and weigh on how
     // Google rates the rest of the site. They stay live and linked for

@@ -237,7 +237,7 @@ export const equipmentTypes: EquipmentType[] = [
     nounPlural: "boom loaders",
     tag: "Lift & Reach",
     summary: "Telescopic boom loaders for lifting pallets and material to height across rough ground.",
-    metaTitle: "Boom Loader Rental Oman | Telehandler Hire from Sohar",
+    metaTitle: "Boom Loader for Rent in Oman with Operator | Sohar & Muscat",
     metaDescription:
       "Boom loader for rent in Oman with operator: lifts blocks and pallets to upper floors on rough ground. Daily or monthly, delivered across Oman from Sohar.",
     overview:

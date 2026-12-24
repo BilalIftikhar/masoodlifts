@@ -58,6 +58,14 @@ function summaryLines(data: FormFields) {
   ].filter(Boolean) as string[]
 }
 
+/**
+ * Agencies use the form to pitch SEO, web design, and guest posts. Such
+ * messages are labelled in the subject, never dropped, so the inbox can filter
+ * them and a real customer who trips the pattern is still delivered.
+ */
+const salesPitch =
+  /\b(seo|backlinks?|guest post(s|ing)?|web ?site (design|redesign|development)|web (design|development)|digital marketing|domain authority|search engine optimi[sz]ation|(first|1st) page of google|rank(ing)? (on|in) google)\b/i
+
 type InquiryFormProps = {
   equipmentOptions: string[]
   locationOptions: string[]
@@ -125,7 +133,7 @@ export function InquiryForm({
       method: "POST",
       headers: { "Content-Type": "application/json", Accept: "application/json" },
       body: JSON.stringify({
-        _subject: `Equipment rental inquiry: ${formData.equipment || "General"}${formData.location ? ` — ${formData.location}` : ""}`,
+        _subject: `${salesPitch.test(`${formData.company} ${formData.message}`) ? "[SALES PITCH] " : ""}Equipment rental inquiry: ${formData.equipment || "General"}${formData.location ? ` — ${formData.location}` : ""}`,
         _template: "table",
         _captcha: "false",
         ...(formData.email && { _replyto: formData.email }),

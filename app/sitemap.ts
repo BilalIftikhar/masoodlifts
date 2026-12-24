@@ -16,7 +16,7 @@ import { arabicPages, arabicPathFor } from "@/lib/arabic"
  * Google the field is unreliable, and it then ignores lastmod for the whole site
  * — which slows the crawl of new pages.
  */
-const CONTENT_UPDATED = new Date("2026-10-15")
+const CONTENT_UPDATED = new Date("2026-12-24")
 
 /** hreflang alternates for a page that exists in both languages. */
 function languagesFor(enPath: string) {
@@ -67,6 +67,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: now,
     changeFrequency: "monthly",
     priority: 0.95,
+    alternates: languagesFor(service.href),
   }))
 
   const locationRoutes: MetadataRoute.Sitemap = locations.map((location) => ({

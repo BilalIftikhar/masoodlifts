@@ -41,6 +41,7 @@ const crane = getEquipment("crane")
 const forklift = getEquipment("forklift")
 const excavator = getEquipment("excavator")
 const boomLoader = getEquipment("boom-loader")
+const tipper = getEquipment("tipper")
 const sohar = serviceLocations.find((location) => location.slug === "sohar")!
 
 /**
@@ -49,6 +50,10 @@ const sohar = serviceLocations.find((location) => location.slug === "sohar")!
  *
  * - "Heavy Equipment Rental in Oman" is owned by the homepage.
  * - "Construction Machinery Rental Muscat" is owned by /locations/muscat.
+ *
+ * The transport page covers only what the fleet supports: tipper haulage,
+ * low-bed delivery of hired machines, and loading. Do not add flatbed trailer,
+ * Hiab, or recovery hire until the owner confirms he can supply them.
  *
  * Served by app/services/[slug] alongside the generated equipment × city pages.
  */
@@ -199,6 +204,91 @@ export const services: ServiceHub[] = [
     ctaHeading: "Need a Boom Loader or Excavator?",
     ctaSubheading: "Tell us the job, the site location, and the dates — we'll recommend the machine and quote.",
     whatsappMessage: "Hello Abdul Masood Trading, I need boom loader / excavator rental.",
+  },
+  {
+    slug: "transport-services-oman",
+    equipmentKey: "tipper",
+    href: "/services/transport-services-oman",
+    title: "Heavy Transport & Haulage in Oman",
+    shortTitle: "Transport & Haulage Oman",
+    tag: "Transport & Haulage",
+    description:
+      "Tipper trucks with drivers for sand, aggregate, and spoil, low-bed delivery of the machines you hire, and cranes and forklifts for loading.",
+    heroImage: "/images/fleet/excavator-transport.jpg",
+    heroImageAlt: "Compact excavator loaded on a trailer ready for delivery",
+
+    metaTitle: "Heavy Transport Services in Oman | Tippers & Haulage",
+    metaDescription:
+      "Construction transport in Sohar and across Oman: tipper trucks with drivers, low-bed delivery of hired machines, crane & forklift loading. +968 7928 8727.",
+    serviceType: "Construction haulage and tipper truck rental",
+    areaServed: ["Oman", ...hubsByDistance.map((location) => location.cityName)],
+
+    eyebrow: "Transport & Haulage · Sohar, Oman",
+    h1: "Heavy Transport Services in Oman",
+    intro:
+      "Construction transport from our yard in Sohar Industrial Estate: tipper trucks with licensed drivers to haul sand, aggregate, soil, and site waste, low-bed delivery of the machines you hire from us, and cranes and forklifts to load and offload at either end.",
+    specs: [
+      { label: "Tipper Trucks", value: "With Driver" },
+      { label: "Hired Machines", value: "By Low-Bed" },
+      { label: "Coverage", value: "All 11 Governorates" },
+      { label: "Tipper Hire", value: "Trip–Monthly" },
+    ],
+    bulletGroups: [
+      { title: "Tipper Haulage", items: tipper.fleetItems },
+      {
+        title: "Loading & Offloading",
+        items: [
+          "25 and 50 ton mobile cranes with operator for heavy items on trailers",
+          "3 to 18 ton forklifts for pallets, steel, and container cargo",
+          "Excavators and wheel loaders to load tippers",
+          "Loading and haulage booked together on one schedule",
+        ],
+      },
+      { title: "To Quote Haulage, We Need", items: tipper.quoteChecklist },
+    ],
+    localContext: {
+      heading: "Which Kind of Transport Do You Need?",
+      paragraphs: [
+        "For loose material such as sand, gravel, crusher run, excavated soil, or demolition debris, you need tippers. The number of trucks depends on the volume, the distance to the tip or quarry, and how fast they are loaded. Too few trucks leave the excavator waiting; too many queue behind it.",
+        "For a machine hired from us, we arrange the move. Excavators and heavy forklifts travel by low-bed trailer from Sohar, so tell us about narrow roads, gates, and turning space near your site. Towns on the Batinah coast are the closest to our yard. Duqm, Salalah, and Musandam are long moves that we plan well in advance.",
+        "For cargo arriving on someone else's trailer, you may only need the lift. A mobile crane offloads generators, tanks, steel, and precast, and a forklift clears pallets and container goods. Send the heaviest weight and a photo of the access, and we will suggest the machine.",
+      ],
+    },
+    areasHeading: "Tippers, Loading Machines & Locations",
+    areas: [
+      { name: "Tipper Truck Rental Oman", href: tipper.href },
+      { name: "Tipper Rental Sohar", href: serviceAreaHref(tipper, sohar) },
+      { name: "Crane Rental Oman", href: crane.href },
+      { name: "Forklift Rental Oman", href: forklift.href },
+      { name: "Excavator Rental Oman", href: excavator.href },
+      { name: "Sohar Port", href: "/ports/sohar-port" },
+      ...hubsByDistance.map((location) => ({ name: location.cityName, href: location.href })),
+    ],
+    faqs: [
+      {
+        question: "Are you a transport company in Oman?",
+        answer:
+          "We are an equipment rental company in Sohar that also handles construction haulage. We hire out tipper trucks with drivers, deliver the machines you rent from us, and supply cranes and forklifts for loading. For parcels, house moves, or international freight, a courier or logistics company is the right choice.",
+      },
+      {
+        question: "Can you transport a machine that I already own?",
+        answer:
+          "Ask us before you plan around it. Low-bed moves are normally for machines hired from us. Send the machine's weight, dimensions, pickup point, and drop-off point on WhatsApp, and we will tell you whether we can take the job.",
+      },
+      {
+        question: "How is tipper transport priced?",
+        answer:
+          "By the trip, the day, or the month. A short, defined job is often priced per trip, while ongoing earthworks usually suit a daily or monthly rate. Send the material, volume, and both locations for a quote.",
+      },
+      {
+        question: "Do you provide transport in Sohar and Sohar Port?",
+        answer:
+          "Yes. Sohar is our home base, so it is the quickest area for us to reach. For work inside the port or the Freezone, send the gate requirements early so vehicle, machine, and driver documents can be prepared.",
+      },
+    ],
+    ctaHeading: "Need Material or Machinery Moved?",
+    ctaSubheading: "Tell us what is moving, from where to where, and when. We'll confirm what we can supply and quote.",
+    whatsappMessage: "Hello Abdul Masood Trading, I need transport / haulage. Material or load: ... From: ... To: ... Date: ...",
   },
 ]
 

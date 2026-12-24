@@ -15,7 +15,9 @@ const muscatHub = {
 }
 
 export default function ServicesSection() {
-  const cards = [...services, muscatHub]
+  // Transport and Muscat share a photo, so they are kept apart in the row.
+  const [lifting, earthmoving, transport, ...rest] = services
+  const cards = [lifting, transport, earthmoving, muscatHub, ...rest]
 
   return (
     <section className="w-full bg-background py-20 md:py-28">
@@ -28,7 +30,7 @@ export default function ServicesSection() {
           </p>
         </Reveal>
 
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {cards.map((service, idx) => (
             <Reveal key={service.href} delay={idx * 90} className="h-full">
               <Link
@@ -41,7 +43,7 @@ export default function ServicesSection() {
                     alt={service.heroImageAlt}
                     fill
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
-                    sizes="(min-width: 768px) 33vw, 100vw"
+                    sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                   />
                 </div>
                 <div className="flex flex-1 flex-col justify-between gap-4 p-6">
