@@ -1,7 +1,8 @@
 import type { Faq } from "@/lib/faqs"
 
 /**
- * The seven equipment categories printed on the company letterhead. This is
+ * The seven equipment categories printed on the company letterhead, plus the
+ * machines the client has added since. This is
  * the canonical fleet list: the homepage, /equipment pages, service × city
  * pages, contact form, schema, and llms.txt all read from it.
  *
@@ -27,6 +28,11 @@ export type EquipmentKey =
   | "scissor-lift"
   | "bulldozer"
   | "motor-grader"
+  | "hiab-truck"
+  | "water-tanker"
+  | "bobcat"
+  | "roller-compactor"
+  | "concrete-pump"
 
 export type EquipmentIcon = "crane" | "truck" | "boom" | "forklift" | "excavator" | "tractor" | "loader" | "lift"
 
@@ -831,6 +837,305 @@ export const equipmentTypes: EquipmentType[] = [
         question: "Do you rent graders for road projects outside Sohar?",
         answer:
           "Yes. Motor graders are delivered from Sohar to road and site projects across Oman, usually on weekly or monthly hire.",
+      },
+    ],
+  },
+  // Added December 2026 at the client's request. Sizes, reach, and makes are not
+  // confirmed, so the copy quotes none and says "subject to availability".
+  {
+    key: "hiab-truck",
+    slug: "hiab-truck",
+    href: "/equipment/hiab-truck",
+    slugBase: "hiab-truck-rental",
+    label: "Hiab Truck",
+    labelAr: "هياب",
+    noun: "Hiab truck",
+    nounPlural: "Hiab trucks",
+    tag: "Load & Carry",
+    summary: "Hiab truck (crane truck) hire with operator to load, carry, and offload in one trip.",
+    metaTitle: "Hiab Truck for Rent in Oman (Crane Truck Hire)",
+    metaDescription:
+      "Hiab truck rental with operator in Oman: load, move & offload steel, blocks, generators and cabins with one vehicle. Sohar, Muscat & beyond. +968 7928 8727.",
+    overview:
+      "Hiab truck rental for deliveries, site moves, and light lifting across Oman. A Hiab, also called a crane truck, boom truck, or loader crane, is a flat-deck truck with its own folding crane, so it picks up the load, carries it, and sets it down without a separate crane or forklift at either end.",
+    useCase: "loading, carrying, and offloading materials with one vehicle",
+    icon: "truck",
+    cityPages: false,
+    applications: [
+      { title: "Material Delivery", description: "Moving block pallets, steel, pipes, and timber to sites that have no forklift." },
+      { title: "Generators & Cabins", description: "Relocating generators, tanks, AC units, and small site cabins between locations." },
+      { title: "Light Lifting", description: "Placing items over a boundary wall or onto a plinth within the crane's reach." },
+    ],
+    fleetItems: [
+      "Flat-deck truck with a mounted loader crane",
+      "Operator supplied with the truck",
+      "Slings and lifting accessories arranged on request",
+      "Per-trip, daily, weekly, or monthly hire",
+    ],
+    quoteChecklist: [
+      "Weight and dimensions of the heaviest item",
+      "Pickup and drop-off locations",
+      "How far the item must be placed from where the truck can stand",
+      "Site access: gates, overhead cables, and ground",
+      "Date and number of trips",
+    ],
+    faqs: [
+      {
+        question: "What is a Hiab truck?",
+        answer:
+          "A flat-deck truck with a folding crane fitted to it, used to load, carry, and offload goods with one vehicle. Hiab is a brand name that is widely used for any crane truck.",
+      },
+      {
+        question: "Hiab truck or mobile crane?",
+        answer:
+          "Use a Hiab when a modest load has to be moved from one place to another and set down close to the truck. Use a mobile crane for heavier loads, longer reach, or greater height.",
+      },
+      {
+        question: "How much can a Hiab truck lift?",
+        answer:
+          "It depends on the crane model and falls quickly as the arm extends, so a truck that lifts an item beside its deck may not lift it at full reach. Send the weight and the distance, and we will confirm whether an available truck suits the job.",
+      },
+      {
+        question: "Does the Hiab come with an operator?",
+        answer:
+          "Yes. The truck is supplied with an operator who drives it and works the crane.",
+      },
+    ],
+  },
+  {
+    key: "water-tanker",
+    slug: "water-tanker",
+    href: "/equipment/water-tanker",
+    slugBase: "water-tanker-rental",
+    label: "Water Tanker",
+    labelAr: "تنكر ماء",
+    noun: "water tanker",
+    nounPlural: "water tankers",
+    tag: "Site Water",
+    summary: "Water tanker hire with driver for dust control, compaction, and construction water.",
+    metaTitle: "Water Tanker for Rent in Oman (Water Bowser Hire)",
+    metaDescription:
+      "Water tanker rental with driver in Oman for dust control, soil compaction, curing & construction water. Sohar, Muscat & project sites. Call +968 7928 8727.",
+    overview:
+      "Water tanker rental for construction sites, road works, and earthworks across Oman. A water tanker, or bowser, keeps dust down on haul roads, wets fill so that it compacts properly, and supplies construction water where there is no connection on site.",
+    useCase: "dust control, soil compaction, and supplying construction water",
+    icon: "truck",
+    cityPages: false,
+    applications: [
+      { title: "Dust Control", description: "Wetting haul roads, crusher yards, and open plots to keep dust away from workers and neighbours." },
+      { title: "Soil Compaction", description: "Adding moisture to fill and road layers before the roller passes over them." },
+      { title: "Construction Water", description: "Filling site tanks for concrete curing, washing, and general use." },
+    ],
+    fleetItems: [
+      "Water tanker trucks with driver",
+      "Works with graders and rollers on road and platform jobs",
+      "Per-trip, daily, weekly, or monthly hire",
+    ],
+    quoteChecklist: [
+      "What the water is for: dust, compaction, curing, or filling a tank",
+      "Approximate volume per day",
+      "Where the water is collected and delivered",
+      "Access road and turning space",
+      "Start date and duration",
+    ],
+    faqs: [
+      {
+        question: "What is a water tanker used for on a construction site?",
+        answer:
+          "Keeping dust down, wetting soil before compaction, curing concrete, and filling site tanks where there is no water connection.",
+      },
+      {
+        question: "Do you supply drinking water?",
+        answer:
+          "This page is about construction water. Drinking water has to be carried in a tanker approved for it, so ask us first and do not use construction water for drinking or cooking.",
+      },
+      {
+        question: "What tanker size do I need?",
+        answer:
+          "Work from the volume you use in a day and the distance to the filling point. Send us both, and we will confirm the tanker available and how many trips it needs.",
+      },
+      {
+        question: "Can I rent a tanker by the month?",
+        answer:
+          "Yes. Road and earthworks projects usually take a tanker weekly or monthly. Short jobs can be priced per trip or per day.",
+      },
+    ],
+  },
+  {
+    key: "bobcat",
+    slug: "bobcat",
+    href: "/equipment/bobcat",
+    slugBase: "bobcat-rental",
+    label: "Bobcat",
+    labelAr: "بوبكات",
+    noun: "Bobcat",
+    nounPlural: "Bobcats",
+    tag: "Skid Steer Loader",
+    summary: "Bobcat (skid steer loader) hire with operator for tight plots, clean-up, and light loading.",
+    metaTitle: "Bobcat for Rent in Oman (Skid Steer Loader Hire)",
+    metaDescription:
+      "Bobcat (skid steer loader) rental with operator in Oman for tight plots, levelling, clean-up & landscaping. Sohar, Muscat & beyond. Call +968 7928 8727.",
+    overview:
+      "Bobcat rental for small plots, yards, and indoor clean-up across Oman. Bobcat is a brand name, but on site it usually means any skid steer loader: a compact machine that turns on the spot, so it can load, level, and carry material where a JCB or wheel loader cannot fit.",
+    useCase: "loading, levelling, and clearing material in tight spaces",
+    icon: "loader",
+    cityPages: false,
+    applications: [
+      { title: "Tight Plots", description: "Moving sand and soil through narrow side passages and between buildings." },
+      { title: "Site Clean-Up", description: "Collecting debris, blocks, and waste and loading it for removal." },
+      { title: "Landscaping & Levelling", description: "Spreading sand and soil for gardens, interlock paving, and yards." },
+    ],
+    fleetItems: [
+      "Compact skid steer loader with bucket",
+      "Operator supplied with the machine",
+      "Other attachments subject to availability, so ask when you book",
+      "Daily, weekly, and monthly hire",
+    ],
+    quoteChecklist: [
+      "The job: clearing, levelling, loading, or carrying",
+      "Narrowest gate or passage on the way in",
+      "Material and approximate volume",
+      "Whether you also need a tipper to take it away",
+      "Site location and duration",
+    ],
+    faqs: [
+      {
+        question: "What is a Bobcat used for?",
+        answer:
+          "Loading, levelling, and carrying loose material in small spaces: villa plots, yards, basements, and landscaping. It turns on the spot, so it works where larger loaders cannot.",
+      },
+      {
+        question: "Is every skid steer loader a Bobcat?",
+        answer:
+          "No. Bobcat is one brand, but the name is used locally for skid steer loaders in general. The machine supplied may be another make that does the same job.",
+      },
+      {
+        question: "Bobcat or JCB?",
+        answer:
+          "A Bobcat is smaller and suits tight access and clean-up. A JCB backhoe loader also digs trenches and foundations. If you need digging, choose the JCB.",
+      },
+      {
+        question: "Can a Bobcat work inside a building?",
+        answer:
+          "It can, if the doorway, floor strength, and ventilation allow it. Tell us where it will work so these can be checked first.",
+      },
+    ],
+  },
+  {
+    key: "roller-compactor",
+    slug: "roller-compactor",
+    href: "/equipment/roller-compactor",
+    slugBase: "roller-compactor-rental",
+    label: "Roller Compactor",
+    labelAr: "رولر",
+    noun: "roller compactor",
+    nounPlural: "roller compactors",
+    tag: "Compaction",
+    summary: "Road roller hire with operator to compact soil, sub-base, and road layers.",
+    metaTitle: "Roller Compactor for Rent in Oman (Road Roller Hire)",
+    metaDescription:
+      "Roller compactor (road roller) rental with operator in Oman for soil, sub-base, platforms & roads. Sohar, Muscat & project sites. Call +968 7928 8727.",
+    overview:
+      "Roller compactor rental for roads, building platforms, and yards across Oman. A roller, also called a road roller or compactor, presses each layer of soil or sub-base until it is dense enough to carry the road, slab, or paving above it.",
+    useCase: "compacting soil, sub-base, and road layers",
+    icon: "tractor",
+    cityPages: false,
+    applications: [
+      { title: "Road Layers", description: "Compacting sub-grade and sub-base after the grader has levelled them." },
+      { title: "Building Platforms", description: "Compacting imported fill layer by layer under slabs and foundations." },
+      { title: "Yards & Parking", description: "Preparing ground for interlock paving, concrete, or asphalt." },
+    ],
+    fleetItems: [
+      "Roller compactors with operator",
+      "Works with graders, water tankers, and tippers",
+      "Daily, weekly, and monthly hire",
+    ],
+    quoteChecklist: [
+      "Material: sand, gravel, sub-base, or asphalt",
+      "Length and width of the area, and the layer thickness",
+      "Space available and any structures close by",
+      "Whether you also need a grader or water tanker",
+      "Site location and duration",
+    ],
+    faqs: [
+      {
+        question: "What does a roller compactor do?",
+        answer:
+          "It presses soil, sub-base, or asphalt into a dense layer so that the surface above does not settle or crack.",
+      },
+      {
+        question: "Why is water needed for compaction?",
+        answer:
+          "Soil packs best at the right moisture. Too dry and it stays loose; too wet and it turns soft. The site engineer sets the moisture, and a water tanker adds it before rolling.",
+      },
+      {
+        question: "How many passes does a roller need?",
+        answer:
+          "It depends on the material, the layer thickness, and the machine. Projects set it with a trial area and confirm the result with density tests.",
+      },
+      {
+        question: "Can a roller work next to an existing building?",
+        answer:
+          "Vibration can affect nearby walls and buried pipes. Tell us what is close by, so a suitable machine or a static method can be discussed with your engineer.",
+      },
+    ],
+  },
+  {
+    key: "concrete-pump",
+    slug: "concrete-pump",
+    href: "/equipment/concrete-pump",
+    slugBase: "concrete-pump-rental",
+    label: "Concrete Pump",
+    labelAr: "مضخة خرسانة",
+    noun: "concrete pump",
+    nounPlural: "concrete pumps",
+    tag: "Concrete Placing",
+    summary: "Concrete pump hire with operator to place ready-mix in slabs, columns, and foundations.",
+    metaTitle: "Concrete Pump for Rent in Oman with Operator",
+    metaDescription:
+      "Concrete pump rental with operator in Oman for slabs, foundations, columns & upper floors. Sohar, Muscat & project sites. Call +968 7928 8727 to book a pour.",
+    overview:
+      "Concrete pump rental for slabs, foundations, columns, and upper floors across Oman. The pump takes ready-mix from the mixer truck and moves it through a pipe or boom to where it is needed, so a pour finishes faster than with a crane bucket or wheelbarrows. The concrete itself comes from your ready-mix supplier.",
+    useCase: "placing ready-mix concrete in slabs, foundations, and upper floors",
+    icon: "boom",
+    cityPages: false,
+    applications: [
+      { title: "Slabs & Upper Floors", description: "Placing concrete across a floor or roof slab without stopping to move a bucket." },
+      { title: "Foundations", description: "Reaching footings and raft foundations that a mixer truck cannot drive up to." },
+      { title: "Difficult Access", description: "Pumping over walls or through to the back of a plot." },
+    ],
+    fleetItems: [
+      "Concrete pump with operator",
+      "Pump type matched to the pour height, distance, and volume, subject to availability",
+      "Per-pour, daily, or project hire",
+    ],
+    quoteChecklist: [
+      "Volume of concrete in cubic metres",
+      "Height and distance from the pump to the furthest point",
+      "Concrete mix and your ready-mix supplier",
+      "Where the pump and mixer trucks will stand",
+      "Date and start time of the pour",
+    ],
+    faqs: [
+      {
+        question: "Do you supply the concrete as well?",
+        answer:
+          "No, this service is for the pump and its operator. Order the concrete from a ready-mix supplier and tell them that it will be pumped, because the mix must suit pumping.",
+      },
+      {
+        question: "Boom pump or line pump?",
+        answer:
+          "A boom pump places concrete through a folding arm and suits larger slabs and height. A line pump uses pipes laid along the ground and suits smaller or awkward pours. Tell us about the job and we will confirm what is available.",
+      },
+      {
+        question: "How far ahead should I book?",
+        answer:
+          "As early as you can fix the pour date, so that the pump and the ready-mix deliveries can be timed together.",
+      },
+      {
+        question: "What does the site need to prepare?",
+        answer:
+          "Firm, level ground for the pump, room for mixer trucks, no overhead cables in the boom's path, and an agreed place to wash out.",
       },
     ],
   },

@@ -82,6 +82,6 @@ Not targeted, on purpose: "crane operator" / "forklift operator job in oman" (11
 | مان لفت | 20 | – | /ar/equipment/boom-lift |
 | فوركلفت | 140 | 7 | /ar/equipment/forklift |
 
-Needs the owner's confirmation before a page is written: hiab truck (320), bobcat (590), water tanker (480), roller compactor (110), concrete pump (90).
+Added the same day at the client's request, each with an Oman, a Sohar, and an Arabic page: hiab truck (320), bobcat (590), water tanker (480), roller compactor (110), concrete pump (90). Sizes and makes are still to be confirmed.
 
 Not targeted, on purpose: "construction companies in oman" (1000, not the business), operator job searches, and "transport"/"نقل" on their own (too broad).

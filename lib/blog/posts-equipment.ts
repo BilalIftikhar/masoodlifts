@@ -18,7 +18,7 @@ export const equipmentPosts: BlogPostInput[] = [
     description:
       "Low-bed trailers carry tall, heavy machines, flatbeds carry steel and pallets, and tippers carry loose material. How to choose, and what to measure first.",
     category: "Transport",
-    equipment: ["tipper", "excavator", "crane", "forklift"],
+    equipment: ["tipper", "hiab-truck", "excavator", "crane", "forklift"],
     datePublished: "2026-12-24",
     places: ["Oman", "Sohar"],
     heroImage: "/images/fleet/excavator-transport.jpg",
@@ -73,7 +73,7 @@ export const equipmentPosts: BlogPostInput[] = [
       { type: "heading", level: 2, text: "What Abdul Masood Trading Can Do" },
       {
         type: "paragraph",
-        text: "We hire out tipper trucks with drivers, and we arrange low-bed delivery for the excavators, forklifts, and other machines you rent from us. We also supply mobile cranes and forklifts to unload cargo arriving on another company's trailer. We do not list flatbed trailers for hire on their own, so check with us before planning around one.",
+        text: "We hire out tipper trucks with drivers and Hiab trucks that load themselves, and we arrange low-bed delivery for the excavators, forklifts, and other machines you rent from us. We also supply mobile cranes and forklifts to unload cargo arriving on another company's trailer. We do not list flatbed trailers for hire on their own, so check with us before planning around one.",
       },
     ],
     relatedLinks: [
@@ -107,7 +107,7 @@ export const equipmentPosts: BlogPostInput[] = [
     description:
       "The main construction machines used in Oman, with English names, local Arabic names, and what each one does: excavator, JCB, shovel, tipper, crane and more.",
     category: "Equipment Guides",
-    equipment: ["excavator", "jcb", "wheel-loader", "bulldozer", "motor-grader", "tipper", "boom-loader"],
+    equipment: ["excavator", "jcb", "wheel-loader", "bulldozer", "motor-grader", "tipper", "boom-loader", "bobcat", "roller-compactor", "water-tanker", "hiab-truck", "concrete-pump"],
     datePublished: "2026-12-24",
     places: ["Oman"],
     heroImage: "/images/fleet/telehandler-jcb.jpg",
@@ -115,7 +115,7 @@ export const equipmentPosts: BlogPostInput[] = [
     content: [
       {
         type: "paragraph",
-        text: "Short answer: construction machines fall into four groups. Earthmoving machines dig, push, and load (excavator, JCB, wheel loader, bulldozer, motor grader). Haulage trucks move loose material (tipper). Lifting machines raise materials (crane, forklift, boom loader). Access machines raise people (boom lift, scissor lift). The same machine often has two or three names on site, so the table below lists them side by side.",
+        text: "Short answer: construction machines fall into four main groups. Earthmoving machines dig, push, and load (excavator, JCB, wheel loader, Bobcat, bulldozer, motor grader). Trucks carry material and water (tipper, Hiab, water tanker). Lifting machines raise materials (crane, forklift, boom loader). Access machines raise people (boom lift, scissor lift). The same machine often has two or three names on site, so the table below lists them side by side.",
       },
       {
         type: "table",
@@ -128,6 +128,11 @@ export const equipmentPosts: BlogPostInput[] = [
           ["Bulldozer", "Dozer", "بلدوزر", "Pushing and spreading earth, land clearing"],
           ["Motor grader", "Grader", "جريدر", "Finishing roads and platforms to level"],
           ["Tipper", "Dump truck, dumper", "قلاب", "Hauling sand, aggregate, soil, and debris"],
+          ["Skid steer loader", "Bobcat", "بوبكات", "Loading and levelling in tight spaces"],
+          ["Roller compactor", "Road roller", "رولر، مدحلة", "Compacting soil and road layers"],
+          ["Water tanker", "Water bowser", "تنكر ماء", "Dust control and construction water"],
+          ["Hiab truck", "Crane truck, boom truck", "هياب", "Loading, carrying, and offloading in one trip"],
+          ["Concrete pump", "Boom pump, line pump", "مضخة خرسانة", "Placing concrete in slabs and foundations"],
           ["Mobile crane", "Truck crane", "رافعة، كرين", "Lifting steel, precast, and machinery"],
           ["Forklift", "Fork lift truck", "رافعة شوكية، فوركلفت", "Moving pallets and unloading containers"],
           ["Boom loader", "Telehandler, telescopic handler", "بوم لودر، رافعة تلسكوبية", "Placing materials on upper floors"],
@@ -158,7 +163,7 @@ export const equipmentPosts: BlogPostInput[] = [
       { type: "heading", level: 2, text: "Not Sure Which One You Need?" },
       {
         type: "paragraph",
-        text: "Describe the job instead of the machine: what has to be dug, moved, or lifted, how much of it, how high or how far, and where the site is. A photo helps more than a machine name. Abdul Masood Trading rents all eleven machines in this table from Sohar, and we will suggest the one that fits.",
+        text: "Describe the job instead of the machine: what has to be dug, moved, or lifted, how much of it, how high or how far, and where the site is. A photo helps more than a machine name. Abdul Masood Trading rents every machine in this table from Sohar, and we will suggest the one that fits.",
       },
     ],
     relatedLinks: [
@@ -181,7 +186,7 @@ export const equipmentPosts: BlogPostInput[] = [
       {
         question: "What are the main types of heavy equipment?",
         answer:
-          "Earthmoving machines (excavator, backhoe loader, wheel loader, bulldozer, grader), haulage trucks (tipper), lifting machines (crane, forklift, boom loader), and access platforms (boom lift, scissor lift).",
+          "Earthmoving machines (excavator, backhoe loader, wheel loader, bulldozer, grader), trucks (tipper, Hiab, water tanker), lifting machines (crane, forklift, boom loader), and access platforms (boom lift, scissor lift).",
       },
     ],
   },

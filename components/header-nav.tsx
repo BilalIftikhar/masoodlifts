@@ -73,7 +73,8 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
                 {menu.label}
                 <ChevronDown size={14} className="transition-transform group-hover:rotate-180" />
               </Link>
-              <div className="invisible absolute left-1/2 top-full z-50 w-72 -translate-x-1/2 translate-y-1 rounded-lg border border-border bg-card p-2 opacity-0 shadow-xl transition-all group-hover:visible group-hover:translate-y-2 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-2 group-focus-within:opacity-100">
+              <div className={`invisible absolute left-1/2 top-full z-50 ${menu.items.length > 10 ? "w-[30rem]" : "w-72"} -translate-x-1/2 translate-y-1 rounded-lg border border-border bg-card p-2 opacity-0 shadow-xl transition-all group-hover:visible group-hover:translate-y-2 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-2 group-focus-within:opacity-100`}>
+                <div className={menu.items.length > 10 ? "grid grid-cols-2" : undefined}>
                 {menu.items.map((item) => (
                   <Link
                     key={item.href}
@@ -84,6 +85,7 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
                     {item.sub && <span className="block text-xs text-muted-foreground">{item.sub}</span>}
                   </Link>
                 ))}
+                </div>
                 <Link
                   href={menu.href}
                   className="mt-1 block rounded-md px-3 py-2 text-center text-xs font-bold uppercase tracking-wide text-accent hover:bg-secondary transition-colors"

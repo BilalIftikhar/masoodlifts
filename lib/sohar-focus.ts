@@ -259,4 +259,74 @@ export const soharFocus: Record<EquipmentKey, SoharFocus> = {
     metaDescription:
       "Motor grader rental in Sohar with operator for road formation, plot platforms & graded tracks — Industrial Estate, Freezone & beyond. +968 7928 8727.",
   },
+  "hiab-truck": {
+    paragraphs: [
+      "Hiab trucks in Sohar move block pallets, steel, and pipes from suppliers to villa plots and workshops, and shift generators, tanks, and cabins between yards in the industrial estate.",
+      "They suit sites with no forklift, because the truck offloads itself. The limits are weight and reach: heavy plant items, long reaches, and high lifts at the port or a factory still need a mobile crane.",
+      "Before you book, check for overhead cables along the street and make sure there is firm ground for the truck's stabiliser legs. Send a photo of the drop-off point and the item's weight.",
+    ],
+    areaSlugs: ["sohar-industrial-estate", "sohar-city-centre", "sohar-freezone"],
+    faqs: [
+      { question: "Can a Hiab deliver blocks to a villa plot in Sohar?", answer: "Yes, if the truck can stand on firm ground close to the drop point and no cables cross the lifting area." },
+      { question: "Can I book a Hiab in Sohar for one trip?", answer: "Yes. Short moves around Sohar can be booked per trip or per day, subject to availability." },
+    ],
+    metaDescription:
+      "Hiab truck rental in Sohar with operator to load, carry & offload blocks, steel, generators & cabins — Industrial Estate, Freezone & city. +968 7928 8727.",
+  },
+  "water-tanker": {
+    paragraphs: [
+      "Water tankers in Sohar work on road and platform jobs in the industrial estate and Freezone, where fill has to be wetted before the roller, and on open plots where the coastal wind lifts dust.",
+      "For compaction, the tanker, grader, and roller work as one team, so book them on the same schedule. Too little water leaves fill loose, and too much turns it to mud; the site engineer sets the moisture needed.",
+      "Tell us where the tanker will fill up. The distance to the filling point decides how many trips it can make in a day.",
+    ],
+    areaSlugs: ["sohar-industrial-estate", "sohar-freezone", "falaj-al-qabail"],
+    faqs: [
+      { question: "Can I hire a water tanker for dust control in Sohar?", answer: "Yes. Tankers with drivers can be hired by the day, week, or month for haul roads and open plots." },
+      { question: "Can the tanker be booked with a grader and roller?", answer: "Yes. Booking all three together keeps road and platform work on one schedule." },
+    ],
+    metaDescription:
+      "Water tanker rental in Sohar with driver for dust control, compaction & construction water — Industrial Estate, Freezone & road jobs. Call +968 7928 8727.",
+  },
+  "bobcat": {
+    paragraphs: [
+      "Bobcats in Sohar work where bigger loaders do not fit: side passages of villas in Al Hambar and Falaj Al Qabail, courtyards in the city centre, and factory yards crowded with stock.",
+      "Typical jobs are spreading sand before interlock paving, clearing blocks and debris at the end of a build, and moving material from the street to the back of a plot.",
+      "Measure the narrowest gate before you book. If the soil has to leave the site, add a tipper so the two machines work together.",
+    ],
+    areaSlugs: ["al-hambar", "falaj-al-qabail", "sohar-city-centre", "sohar-industrial-estate"],
+    faqs: [
+      { question: "Can I rent a Bobcat for one day in Sohar?", answer: "Yes. Sohar is close to our yard, so daily hire suits small clearing and levelling jobs." },
+      { question: "Will a Bobcat fit through my villa gate?", answer: "Send us the gate width and we will check it against the machine that is available." },
+    ],
+    metaDescription:
+      "Bobcat (skid steer) rental in Sohar with operator for villa plots, clean-up, levelling & paving — Al Hambar, Falaj Al Qabail & city. +968 7928 8727.",
+  },
+  "roller-compactor": {
+    paragraphs: [
+      "Rollers in Sohar compact plot platforms and estate roads in the industrial estate and Freezone, and prepare ground for paving at villas and shops across the city.",
+      "Much of the coastal strip is loose sand, which needs moisture and thin layers to compact well. Plan a grader to level, a water tanker to wet, and the roller to finish.",
+      "Ask your engineer about the layer thickness and the density test before work starts, so that a finished layer does not have to be opened up again.",
+    ],
+    areaSlugs: ["sohar-industrial-estate", "sohar-freezone", "falaj-al-qabail"],
+    faqs: [
+      { question: "Do you rent road rollers in Sohar?", answer: "Yes. Roller compactors with operators can be hired for platforms, roads, and yards in Sohar." },
+      { question: "Which machines should I book with a roller?", answer: "Usually a motor grader to level each layer and a water tanker to wet it. Tippers bring in the fill." },
+    ],
+    metaDescription:
+      "Roller compactor rental in Sohar with operator for plot platforms, roads, yards & paving — Industrial Estate, Freezone & city. Call +968 7928 8727.",
+  },
+  "concrete-pump": {
+    paragraphs: [
+      "Concrete pumps in Sohar pour factory floors and foundations in the industrial estate and Freezone, and floor and roof slabs on villas and apartment buildings across the city.",
+      "Timing matters more than anything else. Mixer trucks should arrive one after another, because a long gap can leave concrete setting in the pipe and a visible joint in the slab.",
+      "In summer, plan an early start. Heat shortens the time you have to place and finish the concrete, and the midday work ban stops outdoor work in the afternoon.",
+    ],
+    areaSlugs: ["sohar-industrial-estate", "sohar-freezone", "al-hambar", "falaj-al-qabail"],
+    faqs: [
+      { question: "Can I hire a concrete pump for a villa slab in Sohar?", answer: "Yes. Send the slab area and thickness, the floor height, and a photo of the street, and we will confirm the pump and timing." },
+      { question: "Does the pump come with ready-mix concrete?", answer: "No. You order the concrete from a ready-mix supplier, and we agree the pump timing with you." },
+    ],
+    metaDescription:
+      "Concrete pump rental in Sohar with operator for villa slabs, factory floors & foundations — Industrial Estate, Freezone & city. Call +968 7928 8727.",
+  },
 }

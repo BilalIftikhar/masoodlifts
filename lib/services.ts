@@ -42,6 +42,8 @@ const forklift = getEquipment("forklift")
 const excavator = getEquipment("excavator")
 const boomLoader = getEquipment("boom-loader")
 const tipper = getEquipment("tipper")
+const hiab = getEquipment("hiab-truck")
+const waterTanker = getEquipment("water-tanker")
 const sohar = serviceLocations.find((location) => location.slug === "sohar")!
 
 /**
@@ -52,8 +54,8 @@ const sohar = serviceLocations.find((location) => location.slug === "sohar")!
  * - "Construction Machinery Rental Muscat" is owned by /locations/muscat.
  *
  * The transport page covers only what the fleet supports: tipper haulage,
- * low-bed delivery of hired machines, and loading. Do not add flatbed trailer,
- * Hiab, or recovery hire until the owner confirms he can supply them.
+ * Hiab trucks, water tankers, low-bed delivery of hired machines, and loading.
+ * Do not add flatbed trailer or recovery hire until the owner confirms he can supply them.
  *
  * Served by app/services/[slug] alongside the generated equipment × city pages.
  */
@@ -213,20 +215,20 @@ export const services: ServiceHub[] = [
     shortTitle: "Transport & Haulage Oman",
     tag: "Transport & Haulage",
     description:
-      "Tipper trucks with drivers for sand, aggregate, and spoil, low-bed delivery of the machines you hire, and cranes and forklifts for loading.",
+      "Tippers for sand and spoil, Hiab trucks that load and carry, water tankers, low-bed delivery of the machines you hire, and cranes and forklifts for loading.",
     heroImage: "/images/fleet/excavator-transport.jpg",
     heroImageAlt: "Compact excavator loaded on a trailer ready for delivery",
 
     metaTitle: "Heavy Transport Services in Oman | Tippers & Haulage",
     metaDescription:
-      "Construction transport in Sohar and across Oman: tipper trucks with drivers, low-bed delivery of hired machines, crane & forklift loading. +968 7928 8727.",
+      "Transport in Sohar & across Oman: tippers, Hiab trucks & water tankers with drivers, plus low-bed delivery of hired machines. Call +968 7928 8727.",
     serviceType: "Construction haulage and tipper truck rental",
     areaServed: ["Oman", ...hubsByDistance.map((location) => location.cityName)],
 
     eyebrow: "Transport & Haulage · Sohar, Oman",
     h1: "Heavy Transport Services in Oman",
     intro:
-      "Construction transport from our yard in Sohar Industrial Estate: tipper trucks with licensed drivers to haul sand, aggregate, soil, and site waste, low-bed delivery of the machines you hire from us, and cranes and forklifts to load and offload at either end.",
+      "Construction transport from our yard in Sohar Industrial Estate: tipper trucks with licensed drivers to haul sand, aggregate, soil, and site waste, Hiab trucks that load and offload themselves, water tankers, low-bed delivery of the machines you hire from us, and cranes and forklifts to load and offload at either end.",
     specs: [
       { label: "Tipper Trucks", value: "With Driver" },
       { label: "Hired Machines", value: "By Low-Bed" },
@@ -241,6 +243,7 @@ export const services: ServiceHub[] = [
           "25 and 50 ton mobile cranes with operator for heavy items on trailers",
           "3 to 18 ton forklifts for pallets, steel, and container cargo",
           "Excavators and wheel loaders to load tippers",
+          "Hiab trucks to load, carry, and offload with one vehicle",
           "Loading and haulage booked together on one schedule",
         ],
       },
@@ -251,12 +254,15 @@ export const services: ServiceHub[] = [
       paragraphs: [
         "For loose material such as sand, gravel, crusher run, excavated soil, or demolition debris, you need tippers. The number of trucks depends on the volume, the distance to the tip or quarry, and how fast they are loaded. Too few trucks leave the excavator waiting; too many queue behind it.",
         "For a machine hired from us, we arrange the move. Excavators and heavy forklifts travel by low-bed trailer from Sohar, so tell us about narrow roads, gates, and turning space near your site. Towns on the Batinah coast are the closest to our yard. Duqm, Salalah, and Musandam are long moves that we plan well in advance.",
+        "For pallets, steel, a generator, or a cabin going to a site with no forklift, a Hiab truck is often the simplest choice, because it lifts the load on and off by itself. It suits moderate weights placed close to the truck.",
         "For cargo arriving on someone else's trailer, you may only need the lift. A mobile crane offloads generators, tanks, steel, and precast, and a forklift clears pallets and container goods. Send the heaviest weight and a photo of the access, and we will suggest the machine.",
       ],
     },
     areasHeading: "Tippers, Loading Machines & Locations",
     areas: [
       { name: "Tipper Truck Rental Oman", href: tipper.href },
+      { name: "Hiab Truck Rental Oman", href: hiab.href },
+      { name: "Water Tanker Rental Oman", href: waterTanker.href },
       { name: "Tipper Rental Sohar", href: serviceAreaHref(tipper, sohar) },
       { name: "Crane Rental Oman", href: crane.href },
       { name: "Forklift Rental Oman", href: forklift.href },
@@ -268,7 +274,7 @@ export const services: ServiceHub[] = [
       {
         question: "Are you a transport company in Oman?",
         answer:
-          "We are an equipment rental company in Sohar that also handles construction haulage. We hire out tipper trucks with drivers, deliver the machines you rent from us, and supply cranes and forklifts for loading. For parcels, house moves, or international freight, a courier or logistics company is the right choice.",
+          "We are an equipment rental company in Sohar that also handles construction haulage. We hire out tippers, Hiab trucks, and water tankers with drivers, deliver the machines you rent from us, and supply cranes and forklifts for loading. For parcels, house moves, or international freight, a courier or logistics company is the right choice.",
       },
       {
         question: "Can you transport a machine that I already own?",

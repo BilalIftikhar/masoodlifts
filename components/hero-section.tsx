@@ -38,7 +38,7 @@ export default function HeroSection() {
             style={{ animationDelay: "160ms" }}
           >
             Construction equipment for rent: cranes, tippers, boom loaders, 3 to 18 ton forklifts, excavators, JCBs, wheel
-            loaders, bulldozers, motor graders, boom lifts, and scissor lifts, hired with operators from {siteConfig.legalName} in Sohar. Daily, weekly, and monthly terms
+            loaders, bulldozers, motor graders, rollers, Bobcats, Hiab trucks, water tankers, concrete pumps, boom lifts, and scissor lifts, hired with operators from {siteConfig.legalName} in Sohar. Daily, weekly, and monthly terms
             across the Sultanate.
           </p>
 
