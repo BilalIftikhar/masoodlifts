@@ -175,11 +175,11 @@ export const equipmentTypes: EquipmentType[] = [
     nounPlural: "tipper trucks",
     tag: "Haulage",
     summary: "Tipper truck hire with driver for sand, aggregate, excavated soil, and site waste.",
-    metaTitle: "Tipper Truck for Rent in Oman",
+    metaTitle: "Tipper & Dump Truck for Rent in Oman with Driver",
     metaDescription:
-      "Tipper truck rental with driver in Sohar, Muscat & across Oman for sand, aggregate, soil & site waste. Daily or monthly hire. Call +968 7928 8727.",
+      "Tipper (dump truck) rental with driver in Sohar, Muscat & across Oman for sand, aggregate, soil & site waste. Daily or monthly hire. Call +968 7928 8727.",
     overview:
-      "Tipper truck rental for earthworks, road works, and construction sites across Oman. Our tippers move excavated material off site, bring in sand, gravel, and aggregate, and haul debris to approved disposal points, all with a licensed driver.",
+      "Tipper truck rental for earthworks, road works, and construction sites across Oman. Our tippers, also called dump trucks or dumpers, move excavated material off site, bring in sand, gravel, and aggregate, and haul debris to approved disposal points, all with a licensed driver.",
     useCase: "hauling sand, aggregate, excavated soil, and site waste",
     icon: "truck",
     applications: [
@@ -211,6 +211,11 @@ export const equipmentTypes: EquipmentType[] = [
     ],
     faqs: [
       {
+        question: "Is a tipper the same as a dump truck?",
+        answer:
+          "In everyday use, yes. Tipper, dump truck, and dumper all describe a truck whose body tips up to empty sand, gravel, soil, or debris. Tipper is the common name in Oman.",
+      },
+      {
         question: "Do your tippers come with a driver?",
         answer: "Yes. Every tipper is hired with a licensed driver familiar with site work and haul routes.",
       },
@@ -237,7 +242,7 @@ export const equipmentTypes: EquipmentType[] = [
     nounPlural: "boom loaders",
     tag: "Lift & Reach",
     summary: "Telescopic boom loaders for lifting pallets and material to height across rough ground.",
-    metaTitle: "Boom Loader Rental Oman | Telehandler Hire from Sohar",
+    metaTitle: "Boom Loader (Telehandler) for Rent in Oman with Operator",
     metaDescription:
       "Boom loader for rent in Oman with operator: lifts blocks and pallets to upper floors on rough ground. Daily or monthly, delivered across Oman from Sohar.",
     overview:
@@ -585,7 +590,7 @@ export const equipmentTypes: EquipmentType[] = [
     nounPlural: "boom lifts",
     tag: "Access at Height",
     summary: "Telescopic and articulating boom lift (man lift) hire for safe work at height.",
-    metaTitle: "Boom Lift Rental in Oman (Telescopic Man Lift Hire)",
+    metaTitle: "Boom Lift & Man Lift Rental in Oman (Cherry Picker)",
     metaDescription:
       "Telescopic and articulating boom lift rental in Oman for work at height: cladding, steel, maintenance & installation. Sohar, Muscat & all Oman.",
     overview:

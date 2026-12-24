@@ -318,7 +318,7 @@ export const areas: AreaPage[] = [
     ],
     neighbours: ["sohar", "sohar-freezone", "saham", "liwa"],
     ports: ["sohar-port"],
-    metaTitle: "Equipment Rental Sohar Industrial Estate",
+    metaTitle: "Equipment Rental in Sohar Industrial Area & Estate",
     metaDescription:
       "Crane, forklift & excavator rental in Sohar Industrial Estate (Sohar Industrial City) from our yard on the estate. Fast delivery. Call +968 7928 8727.",
     ...forklift,

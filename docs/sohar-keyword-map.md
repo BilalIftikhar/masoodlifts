@@ -64,3 +64,24 @@ The larger informational demand in Oman that none of them cover:
 | mobile crane | 210 | /equipment/crane ("What is a mobile crane?" FAQ) |
 
 Not targeted, on purpose: "crane operator" / "forklift operator job in oman" (110 each) are job searches, and "car rental" is a different market.
+
+## Keyword additions — Semrush Oman database (2026-12-24)
+
+| Keyword | Volume | KD | Target page |
+|---|---|---|---|
+| transport company in oman | 140 | – | /services/transport-services-oman |
+| شركات نقل | 50 | 13 | /ar/services/transport-services-oman |
+| low bed trailer / lowbed / flatbed trailer | 210 / 140 / 110 | 27 (lowbed) | /blog/low-bed-vs-flatbed-trailer-vs-tipper |
+| heavy equipment, names, types | 90 / 20 / 20 | 15 | /blog/heavy-equipment-names-types-uses |
+| excavation method statement, risk assessment | 40 / 20 | – | /blog/excavation-method-statement-risk-assessment |
+| dump truck, dumper | 210 / 170 | 20 / 33 | /equipment/tipper |
+| telehandler | 320 | 22 | /equipment/boom-loader |
+| man lift, cherry picker | 260 / 140 | 16 / 18 | /equipment/boom-lift |
+| بلدوزر | 170 | 13 | /ar/equipment/bulldozer |
+| جريدر | 40 | – | /ar/equipment/motor-grader |
+| مان لفت | 20 | – | /ar/equipment/boom-lift |
+| فوركلفت | 140 | 7 | /ar/equipment/forklift |
+
+Needs the owner's confirmation before a page is written: hiab truck (320), bobcat (590), water tanker (480), roller compactor (110), concrete pump (90).
+
+Not targeted, on purpose: "construction companies in oman" (1000, not the business), operator job searches, and "transport"/"نقل" on their own (too broad).
