@@ -12,8 +12,8 @@ export default function EquipmentShowcase() {
           <p className="text-sm font-bold uppercase tracking-widest text-accent">Our Fleet</p>
           <h2 className="text-foreground">Equipment &amp; Engineering Machinery for Rent</h2>
           <p className="text-lg font-medium text-muted-foreground">
-            Seven categories of construction and civil works equipment, each hired with an experienced operator or
-            driver.
+            Construction and civil works equipment for earthmoving, lifting, haulage, and work at height, hired by the
+            day, week, or month.
           </p>
         </Reveal>
 
